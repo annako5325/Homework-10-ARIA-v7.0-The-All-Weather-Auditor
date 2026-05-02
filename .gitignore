@@ -1,6 +1,9 @@
 # Environment variables
 .env
 
+# Large files that exceed GitHub limits
+data/dem_20m_hualien.tif
+
 # Python cache
 __pycache__/
 *.py[cod]
